@@ -1,3 +1,5 @@
+maps = ["Inferno", "Mirage", "Dust 2", "Nuke", "Ancient"]
+
 server_1_votes = ["Mirage", "Inferno", "Mirage", "Dust 2"]
 server_2_votes = ["Nuke", "Mirage", "Inferno", "Ancient"]
 all_votes = server_1_votes + server_2_votes
@@ -44,13 +46,18 @@ for i, votes in enumerate(all_votes, start=1):
     print(f"{i} голос", votes)
 print("")
 
-votes_inferno = all_votes.count("Inferno")
-votes_mirage = all_votes.count("Mirage")
-votes_dust_2 = all_votes.count("Dust 2")
-votes_nuke = all_votes.count("Nuke")
-votes_ancient = all_votes.count("Ancient")
 
-votes_numeration = []
-votes_numeration = [votes_inferno, votes_mirage, votes_dust_2, votes_nuke, votes_ancient]
-max_votes = max(votes_numeration)
-print(f"Больше всего голосов набрала карта Inferno, и это: {max_votes}")
+best_map = ""
+votes_maps = []
+
+for map in maps:
+    votes = all_votes.count(map)
+    votes_maps.append(votes)
+max_votes = max(votes_maps)
+
+for map in maps:
+    votes = all_votes.count(map)
+    if votes == max_votes:
+        best_map = map
+
+print(f"Больше всего голосов набрала карта {best_map}, и это: {max_votes}")
