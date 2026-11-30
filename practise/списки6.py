@@ -16,8 +16,7 @@ for i, votes in enumerate(all_votes, start=1):
     print(f"{i} голос", votes)
 print("")
 
-votes_vertigo = "Vertigo" in all_votes
-if votes_vertigo == True:
+if "Vertigo" in all_votes == True:
     print("За Vertigo есть голоса")
 else:
     print("За Vertigo никто не голосовал")
@@ -44,3 +43,14 @@ print("Итоговые голоса за выбор карты:")
 for i, votes in enumerate(all_votes, start=1):
     print(f"{i} голос", votes)
 print("")
+
+votes_inferno = all_votes.count("Inferno")
+votes_mirage = all_votes.count("Mirage")
+votes_dust_2 = all_votes.count("Dust 2")
+votes_nuke = all_votes.count("Nuke")
+votes_ancient = all_votes.count("Ancient")
+
+votes_numeration = []
+votes_numeration = [votes_inferno, votes_mirage, votes_dust_2, votes_nuke, votes_ancient]
+max_votes = max(votes_numeration)
+print(f"Больше всего голосов набрала карта Inferno, и это: {max_votes}")
