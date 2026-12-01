@@ -7,6 +7,7 @@ words = message.split()
 print(f"Зацензурено сообщений: {words.count("***")}")
 print("")
 print(f"Всего слов в сообщении: {len(words)}")
+print("")
 
 words.append("glhf")
 
