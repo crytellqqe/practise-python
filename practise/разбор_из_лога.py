@@ -1,6 +1,6 @@
 chest_log = "зелье;ржавый меч;золото;зелье;ключ;ржавый меч"
 
-chest_log.replace("ржавый меч", "стальной меч")
+chest_log = chest_log.replace("ржавый меч", "стальной меч")
 
 items = chest_log.split(";")
 
