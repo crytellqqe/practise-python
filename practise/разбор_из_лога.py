@@ -1,0 +1,17 @@
+chest_log = "зелье;ржавый меч;золото;зелье;ключ;ржавый меч"
+
+chest_log.replace("ржавый меч", "стальной меч")
+
+items = chest_log.split(";")
+
+if "золото" in items:
+    items.append("алмаз")
+
+print(f"Зелий в инвентаре: {items.count("зелье")}")
+print("")
+
+items.sort()
+
+print("Предметы в инвентаре:")
+for i, item in enumerate(items, start=1):
+    print(f"{i}.", item.upper())
