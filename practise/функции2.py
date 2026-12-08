@@ -7,6 +7,7 @@ def add_to_wallet(income):
 
 balance = 1000
 
-print(calculate_bonus(300))
-print(balance)
-print(add_to_wallet(calculate_bonus(300)))
+print(f"Зачисление с бонусом: {calculate_bonus(300)}")
+print(f"Изначальный баланс: {balance}")
+balance = add_to_wallet(calculate_bonus(300))
+print(f"Итоговый баланс {balance}")
